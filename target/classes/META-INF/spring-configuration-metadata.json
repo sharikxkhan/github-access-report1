@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "github",
+      "type": "com.cloudeagle.githubaccess.config.GitHubProperties",
+      "sourceType": "com.cloudeagle.githubaccess.config.GitHubProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "github.api-base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.cloudeagle.githubaccess.config.GitHubProperties"
+    },
+    {
+      "name": "github.per-page",
+      "type": "java.lang.Integer",
+      "sourceType": "com.cloudeagle.githubaccess.config.GitHubProperties"
+    },
+    {
+      "name": "github.thread-pool-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.cloudeagle.githubaccess.config.GitHubProperties"
+    },
+    {
+      "name": "github.token",
+      "type": "java.lang.String",
+      "sourceType": "com.cloudeagle.githubaccess.config.GitHubProperties"
+    }
+  ],
+  "hints": []
+}

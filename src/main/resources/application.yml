@@ -1,0 +1,12 @@
+github:
+  token: ${GITHUB_TOKEN}          # Set via environment variable
+  api-base-url: https://api.github.com
+  per-page: 100                   # Max items per API page (GitHub allows up to 100)
+  thread-pool-size: 20            # Parallel threads for repo collaborator fetching
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: github-access-report
